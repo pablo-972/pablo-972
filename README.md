@@ -1,7 +1,7 @@
 <h1 align="center">Hi there!👋</h1>
 
 I am Pablo, also known as Sulkaz, a software engineer specialized in cybersecurity and artificial intelligence. <br>
-I am currently learning about computer forensics and malware analysis, and developing cybersecurity tools using AI.
+I am currently learning about computer forensics and malware analysis, and developing AI-powered cybersecurity tools.
 
 [![Porfolio](https://img.shields.io/badge/Portfolio-Vercel-black?style=for-the-badge&logo=vercel&logoColor=white)](https://pablo-slk-portfolio.vercel.app)
 
@@ -13,6 +13,7 @@ I am currently learning about computer forensics and malware analysis, and devel
 - [AIM](https://github.com/pablo-972/AIM): modular malware analysis system combining traditional tools, AI agents, and automated reporting
 - [Rustshot](https://github.com/pablo-972/Rustshot): registry snapshots and diffs for Windows malware analysis. A single .exe with GUI and CLI, from Windows 7 to 11.
 - [Adyn](https://github.com/pablo-972/Adyn): an android analysis lab. Set up with one command.
+- [EverythINT](https://github.com/pablo-972/EverythINT): AI-driven all-source intelligence: ask in your own words, and local AI agents search public sources for you. Under development!
 
 <br>
 
