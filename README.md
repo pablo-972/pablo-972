@@ -1,7 +1,7 @@
 <h1 align="center">Hi there!👋</h1>
 
 I am Pablo, also known as Sulkaz, a software engineer specialized in cybersecurity and artificial intelligence. <br>
-I am currently learning about computer forensics and malware analysis, and developing AI-powered cybersecurity tools.
+I am currently learning about digital forensics and malware analysis, and developing AI-powered cybersecurity tools.
 
 [![Porfolio](https://img.shields.io/badge/Portfolio-Vercel-black?style=for-the-badge&logo=vercel&logoColor=white)](https://pablo-slk-portfolio.vercel.app)
 
@@ -28,10 +28,8 @@ I am currently learning about computer forensics and malware analysis, and devel
   <!-- Languages -->
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust">
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white" alt="C">
   <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++">
   <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
   <br>
   <!-- Tools -->
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
